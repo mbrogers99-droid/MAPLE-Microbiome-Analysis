@@ -1,0 +1,17 @@
+data/
+results/
+*.html
+*.knit.md
+*.RData
+*.rds
+*.csv
+*.tsv
+*.xlsx
+*.biom
+*.fasta
+*.fastq*
+*.nwk
+.Rhistory
+.Rproj.user/
+*_files/
+scripts/ancom_bc_v1.0.R
